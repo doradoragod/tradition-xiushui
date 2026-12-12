@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,sips=0": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_0",
+      "y": 0
+    },
+    "facing=north,sips=1": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_1",
+      "y": 0
+    },
+    "facing=north,sips=2": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_2",
+      "y": 0
+    },
+    "facing=north,sips=3": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_3",
+      "y": 0
+    },
+    "facing=east,sips=0": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_0",
+      "y": 90
+    },
+    "facing=east,sips=1": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_1",
+      "y": 90
+    },
+    "facing=east,sips=2": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_2",
+      "y": 90
+    },
+    "facing=east,sips=3": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_3",
+      "y": 90
+    },
+    "facing=south,sips=0": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_0",
+      "y": 180
+    },
+    "facing=south,sips=1": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_1",
+      "y": 180
+    },
+    "facing=south,sips=2": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_2",
+      "y": 180
+    },
+    "facing=south,sips=3": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_3",
+      "y": 180
+    },
+    "facing=west,sips=0": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_0",
+      "y": 270
+    },
+    "facing=west,sips=1": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_1",
+      "y": 270
+    },
+    "facing=west,sips=2": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_2",
+      "y": 270
+    },
+    "facing=west,sips=3": {
+      "model": "tradition-xiushui:block/chrysanthemum_tea_cup_3",
+      "y": 270
+    }
+  }
+}

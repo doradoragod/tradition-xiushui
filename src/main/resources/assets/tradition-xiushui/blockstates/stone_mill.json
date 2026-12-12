@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_0"
+    },
+    "rotation=1": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_1"
+    },
+    "rotation=2": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_2"
+    },
+    "rotation=3": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_3"
+    },
+    "rotation=4": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_4"
+    },
+    "rotation=5": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_5"
+    },
+    "rotation=6": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_6"
+    },
+    "rotation=7": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_7"
+    },
+    "rotation=8": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_8"
+    },
+    "rotation=9": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_9"
+    },
+    "rotation=10": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_10"
+    },
+    "rotation=11": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_11"
+    },
+    "rotation=12": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_12"
+    },
+    "rotation=13": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_13"
+    },
+    "rotation=14": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_14"
+    },
+    "rotation=15": {
+      "model": "tradition-xiushui:block/stone_mill_rotation_15"
+    }
+  }
+}

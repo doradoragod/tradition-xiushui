@@ -1,0 +1,6 @@
+﻿{
+  "variants": {
+    "lit=false": { "model": "tradition-xiushui:block/xiushui_ren" },
+    "lit=true": { "model": "tradition-xiushui:block/xiushui_ren_on" }
+  }
+}

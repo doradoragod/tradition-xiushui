@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "tradition-xiushui:baked_taro"
+    },
+    "B": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "BA ",
+    "AA "
+  ],
+  "result": {
+    "count": 3,
+    "item": "tradition-xiushui:taro_dough"
+  }
+}

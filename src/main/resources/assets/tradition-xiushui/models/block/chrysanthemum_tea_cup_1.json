@@ -1,0 +1,7 @@
+{
+  "parent": "tradition-xiushui:block/tea_cup_sips_1",
+  "textures": {
+    "tea": "tradition-xiushui:block/chrysanthemum_tea_liquid",
+    "particle": "tradition-xiushui:block/chrysanthemum_tea_liquid"
+  }
+}

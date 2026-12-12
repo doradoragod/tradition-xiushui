@@ -1,0 +1,1176 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "tradition-xiushui:block/stone_mill_base",
+    "1": "tradition-xiushui:block/stone_mill_wood",
+    "particle": "tradition-xiushui:block/stone_mill_base"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        14
+      ],
+      "to": [
+        3,
+        4,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            4,
+            8,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            4,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "south": {
+          "uv": [
+            4,
+            4,
+            8,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "west": {
+          "uv": [
+            4,
+            4,
+            8,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "up": {
+          "uv": [
+            4,
+            4,
+            8,
+            8
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            8,
+            4
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        2
+      ],
+      "to": [
+        3,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            16,
+            8,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            8,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "west": {
+          "uv": [
+            0,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            8,
+            48
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            8,
+            48
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        2,
+        7
+      ],
+      "to": [
+        15,
+        3,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            52,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "up": {
+          "uv": [
+            4,
+            16,
+            52,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "down": {
+          "uv": [
+            4,
+            16,
+            52,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        5
+      ],
+      "to": [
+        10,
+        9,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            4,
+            40,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            8,
+            4,
+            32,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            12,
+            4,
+            36,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            8,
+            4,
+            32,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            12,
+            8,
+            36,
+            32
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "down": {
+          "uv": [
+            12,
+            8,
+            36,
+            32
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        6,
+        13
+      ],
+      "to": [
+        7,
+        9,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            12,
+            48,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "east": {
+          "uv": [
+            4,
+            12,
+            8,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "south": {
+          "uv": [
+            4,
+            12,
+            8,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "west": {
+          "uv": [
+            56,
+            12,
+            60,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "up": {
+          "uv": [
+            4,
+            56,
+            8,
+            60
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "down": {
+          "uv": [
+            4,
+            4,
+            8,
+            8
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        6,
+        11
+      ],
+      "to": [
+        7,
+        7,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            20,
+            48,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "east": {
+          "uv": [
+            0,
+            20,
+            8,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "south": {
+          "uv": [
+            4,
+            20,
+            8,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "west": {
+          "uv": [
+            56,
+            20,
+            64,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "up": {
+          "uv": [
+            4,
+            56,
+            8,
+            64
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            8,
+            8
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        4,
+        4
+      ],
+      "to": [
+        3,
+        5,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            32,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            8,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            64,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            4,
+            32,
+            8,
+            64
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            8,
+            32
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        3,
+        3
+      ],
+      "to": [
+        12,
+        4,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            40,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            44,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            0,
+            16,
+            40,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            44,
+            40
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            44,
+            40
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        4,
+        12
+      ],
+      "to": [
+        12,
+        5,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            4,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            44,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            36,
+            16,
+            40,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            4,
+            36,
+            44,
+            40
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            44,
+            4
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        4,
+        3
+      ],
+      "to": [
+        12,
+        5,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            4,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            44,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            36,
+            16,
+            40,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            4,
+            36,
+            44,
+            40
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            44,
+            4
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        4,
+        4
+      ],
+      "to": [
+        12,
+        5,
+        7
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            16,
+            12,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            8,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            52,
+            16,
+            64,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            4,
+            52,
+            8,
+            64
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        3,
+        6
+      ],
+      "to": [
+        13,
+        4,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            12,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            8,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            52,
+            16,
+            64,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            4,
+            52,
+            8,
+            64
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            8,
+            12
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        4,
+        9
+      ],
+      "to": [
+        12,
+        5,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            12,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            52,
+            16,
+            64,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            4,
+            52,
+            8,
+            64
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        4,
+        9
+      ],
+      "to": [
+        14,
+        5,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            40,
+            16,
+            48,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            4,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            4,
+            16,
+            12,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            4,
+            60,
+            12,
+            64
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        4,
+        7
+      ],
+      "to": [
+        14,
+        5,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            40,
+            16,
+            44,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            4,
+            16,
+            12,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            52,
+            16,
+            60,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "up": {
+          "uv": [
+            8,
+            52,
+            12,
+            60
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        3,
+        7
+      ],
+      "to": [
+        14,
+        4,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            40,
+            16,
+            44,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            12,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            8,
+            16,
+            12,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "west": {
+          "uv": [
+            52,
+            16,
+            64,
+            20
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "down": {
+          "uv": [
+            8,
+            0,
+            12,
+            12
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        3,
+        9
+      ],
+      "to": [
+        13,
+        4,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            20,
+            48,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "south": {
+          "uv": [
+            4,
+            20,
+            8,
+            24
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            8,
+            4
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_base"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        1
+      ],
+      "to": [
+        3,
+        4,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            8,
+            16
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "east": {
+          "uv": [
+            8,
+            0,
+            12,
+            16
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            8,
+            16
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            4,
+            16
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            8,
+            4
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "down": {
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        15,
+        0,
+        7
+      ],
+      "to": [
+        16,
+        4,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4,
+            16
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "south": {
+          "uv": [
+            8,
+            0,
+            12,
+            16
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            8,
+            16
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "up": {
+          "uv": [
+            8,
+            0,
+            12,
+            8
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        },
+        "down": {
+          "uv": [
+            8,
+            4,
+            12,
+            12
+          ],
+          "texture": "tradition-xiushui:block/stone_mill_wood"
+        }
+      }
+    }
+  ]
+}

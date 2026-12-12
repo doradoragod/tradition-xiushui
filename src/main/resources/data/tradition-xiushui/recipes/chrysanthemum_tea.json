@@ -1,0 +1,10 @@
+{
+  "type": "tradition-xiushui:water_bottle_tea",
+  "ingredient": {
+    "item": "tradition-xiushui:whole_chrysanthemum"
+  },
+  "result": {
+    "item": "tradition-xiushui:chrysanthemum_tea",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "tradition-xiushui:raw_shaozi"
+  },
+  "result": "tradition-xiushui:shaozi"
+}

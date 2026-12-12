@@ -1,0 +1,19 @@
+﻿{
+  "variants": {
+    "liquid=0,progress=0": { "model": "tradition-xiushui:block/iron_pot" },
+    "liquid=0,progress=1": { "model": "tradition-xiushui:block/iron_pot" },
+    "liquid=0,progress=2": { "model": "tradition-xiushui:block/iron_pot" },
+    "liquid=0,progress=3": { "model": "tradition-xiushui:block/iron_pot" },
+    "liquid=0,progress=4": { "model": "tradition-xiushui:block/iron_pot" },
+    "liquid=1,progress=0": { "model": "tradition-xiushui:block/iron_pot_water" },
+    "liquid=1,progress=1": { "model": "tradition-xiushui:block/iron_pot_water" },
+    "liquid=1,progress=2": { "model": "tradition-xiushui:block/iron_pot_water" },
+    "liquid=1,progress=3": { "model": "tradition-xiushui:block/iron_pot_water" },
+    "liquid=1,progress=4": { "model": "tradition-xiushui:block/iron_pot_water" },
+    "liquid=2,progress=0": { "model": "tradition-xiushui:block/iron_pot_oil" },
+    "liquid=2,progress=1": { "model": "tradition-xiushui:block/iron_pot_oil" },
+    "liquid=2,progress=2": { "model": "tradition-xiushui:block/iron_pot_oil" },
+    "liquid=2,progress=3": { "model": "tradition-xiushui:block/iron_pot_oil" },
+    "liquid=2,progress=4": { "model": "tradition-xiushui:block/iron_pot_oil" }
+  }
+}
