@@ -9,6 +9,13 @@
 
 ---
 
+## 下载
+
+直接从 [Releases](https://github.com/doradoragod/tradition-xiushui/releases) 下载最新版本的 `tradition-xiushui-<版本>.jar`：
+
+- 最新试用版：[v1.0.0](https://github.com/doradoragod/tradition-xiushui/releases/tag/v1.0.0)
+- 直链：`https://github.com/doradoragod/tradition-xiushui/releases/download/v1.0.0/tradition-xiushui-1.0.0.jar`
+
 ## 环境要求
 
 | 依赖 | 版本 |
@@ -22,8 +29,9 @@
 ## 安装
 
 1. 安装对应版本的 Fabric Loader。
-2. 把 `fabric-api` 与构建出的 `tradition-xiushui-1.0.0.jar` 一起放进 `.minecraft/mods/`。
-3. 可选：放入 JEI，可在 JEI 中查看豆腐机的加工配方、耗时与单桶水可用次数。
+2. 从 [Releases](https://github.com/doradoragod/tradition-xiushui/releases) 下载 `tradition-xiushui-1.0.0.jar`，和 `fabric-api` 一起放进 `.minecraft/mods/`。
+3. 启动游戏，创造模式物品栏的「修水传统」页签里就能找到全部内容。
+4. 可选：再放入 JEI，可在 JEI 中查看豆腐机的加工配方、耗时与单桶水可用次数。
 
 ---
 
